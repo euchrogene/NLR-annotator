@@ -33,7 +33,7 @@ sudo mv EG_tools /usr/bin
 
 ### 1. Install NLR-Annotator
 ```
-sudo EG_tools install -r https://github.com/euchrogene/euchrogene_nlr-annotator.git -d euchrogene_nlr-annotator -e NLR-Annotator_v.2.0 -m "NLR immune receptor annotation and phylogenomic analysis"
+sudo EG_tools install -r https://github.com/euchrogene/NLR-annotator.git -d NLR-annotator -e NLR-Annotator_v.2.0 -m "NLR immune receptor annotation and phylogenomic analysis"
 ```
 
 ### 2. Display installed software
